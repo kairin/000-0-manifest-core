@@ -34,6 +34,8 @@ It must not:
 
 Use POSIX `sh` only. Keep the script short. Tests use stub programs and a fake `PATH`.
 
+Run the tests from the repository root with `python3 -m unittest discover -s tests`, and check the script with `shellcheck -s sh scripts/bootstrap.sh`.
+
 ## Branches and pull requests
 
 - Never push to `main` directly after the first commit. Make a branch, push it, and open a pull request.
