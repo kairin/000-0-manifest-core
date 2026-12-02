@@ -44,4 +44,4 @@ flowchart TB
 Solid arrows show operational connections. Dotted arrows show guidance, navigation, or support.
 
 
-Workspace policies and STE writing rules apply to all nine core repositories. The new-device bootstrap script prepares a blank computer to run the update command.
+Workspace policies and STE writing rules apply to all ten core repositories. The new-device bootstrap script prepares a blank computer to run the update command.
